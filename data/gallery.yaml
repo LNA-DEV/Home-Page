@@ -19411,6 +19411,106 @@ images:
   - wildlifePhotography
   license: cc-by-sa-4.0
   artist: Lukas Nagel
+- id: fb109f2a-9ae6-49ee-9e90-a893a755b6b5
+  src: _DSC3896_26825.jpg
+  category: portrait
+  section: general
+  title:
+    en: "Hands in the Soil - Woman in Glasses Tending a Pothos"
+    de: "Hände in der Erde - Frau mit Brille pflegt eine Efeutute"
+    sv: "Händerna i jorden - kvinna med glasögon sköter en gullranka"
+  alt:
+    en: "Seen past the dark, blurred head and shoulder of another person, a woman with brown hair pinned back, silver hoops in her ear and cat-eye glasses leans over a table, her fingers in the soil of a small pot with a pothos. Behind her, a glass and other things on the table blur into warm indoor light."
+    de: "Am dunklen, unscharfen Kopf und der Schulter einer anderen Person vorbei: Eine Frau mit zurückgestecktem braunem Haar, silbernen Creolen im Ohr und Cat-Eye-Brille beugt sich über einen Tisch, die Finger in der Erde eines kleinen Topfs mit einer Efeutute. Hinter ihr verschwimmen ein Glas und weitere Dinge auf dem Tisch in warmem Innenlicht."
+    sv: "Förbi en annan persons mörka, suddiga huvud och axel lutar sig en kvinna med bakåtsatt brunt hår, silverringar i örat och cateye-glasögon över ett bord, med fingrarna i jorden i en liten kruka med en gullranka. Bakom henne flyter ett glas och andra saker på bordet ut i varmt inomhusljus."
+  tags:
+    - photo
+    - photography
+    - portrait
+    - portraitPhotography
+    - environmentalPortrait
+    - candid
+    - peoplePhotography
+    - availableLight
+    - bokeh
+    - plants
+    - houseplant
+    - pothos
+    - glasses
+    - overTheShoulder
+    - rosenheim
+    - germany
+  license: all-rights-reserved
+  artist: Lukas Nagel
+  model: [emilia-blum, markus-penninger]
+- id: cfbf4375-815f-4df1-a5e3-9b363845f2ce
+  src: _DSC3904_26880.jpg
+  category: portrait
+  section: general
+  title:
+    en: "Smiling for a Friend - Tattooed Woman in Cat-Eye Glasses"
+    de: "Ein Lächeln für eine Freundin - Tätowierte Frau mit Cat-Eye-Brille"
+    sv: "Ett leende till en vän - tatuerad kvinna med cateye-glasögon"
+  alt:
+    en: "A woman with cat-eye glasses, a spiked septum ring and tattooed arms, one of them a Medusa with snakes for hair, runs a hand through her hair and smiles at a friend. In the blurred foreground, the friend, with wavy blond hair and a lilac knit sweater, holds up a silver camera. Warm orange indoor light fills the room."
+    de: "Eine Frau mit Cat-Eye-Brille, Septum-Ring mit Spikes und tätowierten Armen, darunter eine Medusa mit Schlangenhaar, fährt sich mit der Hand durchs Haar und lächelt eine Freundin an. Im unscharfen Vordergrund hält die Freundin mit welligem blondem Haar und fliederfarbenem Strickpullover eine silberne Kamera hoch. Warmes, orangefarbenes Innenlicht erfüllt den Raum."
+    sv: "En kvinna med cateye-glasögon, en septumring med spikar och tatuerade armar, bland annat en Medusa med ormar som hår, drar handen genom håret och ler mot en vän. I den suddiga förgrunden håller vännen, med vågigt blont hår och en ljuslila stickad tröja, upp en silverfärgad kamera. Varmt, orange inomhusljus fyller rummet."
+  tags:
+    - photo
+    - photography
+    - portrait
+    - portraitPhotography
+    - environmentalPortrait
+    - candid
+    - peoplePhotography
+    - availableLight
+    - smile
+    - glasses
+    - tattoos
+    - medusaTattoo
+    - piercings
+    - friends
+    - photographer
+    - photographerAtWork
+    - rosenheim
+    - germany
+  license: all-rights-reserved
+  artist: Lukas Nagel
+  model: [emilia-blum, julia-hemberger]
+- id: 4fd2b4ff-a9c3-4a35-b85e-eeb28b7b0d18
+  src: _DSC4950_11399.jpg
+  category: landscape
+  section: general
+  title:
+    en: "Where the Fields Fold - Field Barns at Dawn on the Swabian Alb"
+    de: "Wo die Felder Falten werfen - Feldscheunen im Morgengrauen auf der Schwäbischen Alb"
+    sv: "Där fälten veckar sig - lador i gryningen på Schwäbische Alb"
+  alt:
+    en: "Rolling green meadows on the Swabian Alb dip at dawn into a hollow where several small wooden field barns stand among the fields. Beyond them, a row of broad-leaved trees, pale green and yellowish fields and a dark band of forest line the horizon under a clear sky fading from peach to pale turquoise."
+    de: "Sanft gewellte grüne Wiesen auf der Schwäbischen Alb fallen in der Morgendämmerung zu einer Senke ab, in der mehrere kleine hölzerne Feldscheunen zwischen den Feldern stehen. Dahinter säumen eine Reihe Laubbäume, hellgrüne und gelbliche Felder und ein dunkles Waldband den Horizont, unter einem klaren Himmel, der von Pfirsich zu blassem Türkis verläuft."
+    sv: "Böljande gröna ängar på Schwäbische Alb sluttar i gryningen ner mot en sänka där flera små lador av trä står mellan fälten. Bortom dem kantar en rad lövträd, ljusgröna och gulaktiga fält och ett mörkt skogsband horisonten under en klar himmel som skiftar från persika till blekt turkos."
+  tags:
+    - photo
+    - photography
+    - naturePhotography
+    - landscapePhotography
+    - nature
+    - countryside
+    - rural
+    - agriculture
+    - meadow
+    - hills
+    - barn
+    - forest
+    - dawn
+    - sunrise
+    - spring
+    - panorama
+    - swabianAlb
+    - schwäbischeAlb
+    - germany
+  license: all-rights-reserved
+  artist: Lukas Nagel
 projects:
 - slug: above-the-clouds
   title: Above the Clouds
