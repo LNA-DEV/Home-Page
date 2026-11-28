@@ -50,6 +50,15 @@
   margin-bottom: var(--space-8);
 }
 
+/* Exactly four cards (three people and the invite) as two rows of two: three
+   columns would leave the last card alone in a second row. Narrow screens keep
+   their single column. */
+@media screen and (width > 900px) {
+  .story-page .story-models:has(> :nth-child(4):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .story-page .story-model {
   display: flex;
   align-items: center;

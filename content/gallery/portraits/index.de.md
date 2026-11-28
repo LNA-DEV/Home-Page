@@ -47,7 +47,9 @@ Bisher haben sich vor allem Freunde vor meine Kamera getraut. Hier ist eine klei
 Julia und ich sind schon seit einiger Zeit gut befreundet. Diese Bilder sind an einem Abend am Fenster entstanden, vor den Lichtern der Stadt, einfach aus dem Moment heraus.
 {{< /storyPhoto >}}
 
-{{< storyModels ids="markus-penninger, julia-hemberger" notes="Seit der Schulzeit befreundet | Seit ein paar Jahren befreundet" invite="#kontakt" >}}
+{{< storyPhotos ids="fb109f2a-9ae6-49ee-9e90-a893a755b6b5, cfbf4375-815f-4df1-a5e3-9b363845f2ce" layout="pair" title="Emilia · Unter Freunden" note="Mit Markus und Julia in Rosenheim" >}}
+
+{{< storyModels ids="markus-penninger, julia-hemberger, emilia-blum" notes="Seit der Schulzeit befreundet | Seit ein paar Jahren befreundet | Eine gute Freundin" invite="#kontakt" >}}
 {{< /chapter >}}
 
 {{< storyPhoto id="9704dff0-5ee0-4213-974d-72affc60114e" layout="wide" />}}
