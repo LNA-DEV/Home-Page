@@ -82,6 +82,9 @@ the languages it is written in, and nowhere else shows a link to it:
   it must be `public`. A person who goes `unlisted` or `hidden` takes their
   photos off this page with the next build — the build fails on a placement
   that is no longer allowed, which is the point.
+- A photo placed on the page publishes its story sizes (`fit 480…1440`, the
+  hero also 2048), and the sitemap lists them: run `npm run golden:update`
+  after placing one.
 - Another language: add `index.en.md` / `index.sv.md` with the same `theme` and
   a `translationKey` on all of them; the links above appear in that language by
   themselves. Then `npm run golden:update`.

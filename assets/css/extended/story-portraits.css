@@ -40,6 +40,15 @@
   margin-left: calc(50% - var(--story-wide) / 2);
 }
 
+/* ---- captions ----------------------------------------------------------- */
+
+/* Here a caption names people, not EXIF values (story/people.html). A name may
+   wrap inside itself when it is wider than its column (a portrait beside a
+   landscape in a pair on a phone) rather than run into the next caption. */
+.story-page.story-portraits .story-exif {
+  white-space: normal;
+}
+
 /* ---- storyModels: one card per person ----------------------------------- */
 
 .story-page .story-models {

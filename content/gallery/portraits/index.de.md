@@ -6,7 +6,8 @@ description: "Ich suche Menschen aus der Region, die Lust auf ein entspanntes Sh
 titleSuffix: "LNA-DEV"
 params:
   theme: gallery-portraits
-  featured_image: "dd316803-244a-4a32-a0eb-25bac2c00810"
+  featured_image: "cfbf4375-815f-4df1-a5e3-9b363845f2ce"
+  hero_position: "50% 25%"
   kicker: "TFP-Shootings in Rosenheim, im Inntal und am Chiemsee"
   heading: "Porträts aus dem Moment"
   facts:
@@ -47,7 +48,11 @@ Bisher haben sich vor allem Freunde vor meine Kamera getraut. Hier ist eine klei
 Julia und ich sind schon seit einiger Zeit gut befreundet. Diese Bilder sind an einem Abend am Fenster entstanden, vor den Lichtern der Stadt, einfach aus dem Moment heraus.
 {{< /storyPhoto >}}
 
-{{< storyPhotos ids="fb109f2a-9ae6-49ee-9e90-a893a755b6b5, cfbf4375-815f-4df1-a5e3-9b363845f2ce" layout="pair" title="Emilia · Unter Freunden" note="Mit Markus und Julia in Rosenheim" >}}
+{{< storyPhoto id="fb109f2a-9ae6-49ee-9e90-a893a755b6b5" layout="left" >}}
+### Emilia · Unter Freunden
+
+Auch Emilia ist eine gute Freundin. Die Bilder sind in Rosenheim entstanden, unter Freunden und einfach aus dem Moment heraus.
+{{< /storyPhoto >}}
 
 {{< storyModels ids="markus-penninger, julia-hemberger, emilia-blum" notes="Seit der Schulzeit befreundet | Seit ein paar Jahren befreundet | Eine gute Freundin" invite="#kontakt" >}}
 {{< /chapter >}}
