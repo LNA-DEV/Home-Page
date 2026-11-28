@@ -101,3 +101,12 @@ models:
       en: Julia and I have been good friends for a couple of years now. Most of the photos were taken in the moment because of this.
       de: Julia und ich sind jetzt schon seit einiger Zeit gut befreundet. Die meisten Fotos sind deswegen aus dem Moment heraus entstanden.
       sv: Julia och jag har varit bra vänner i några år nu. Därför är de flesta fotografierna tagna spontant och i stunden.
+  - slug: emilia-blum
+    name: Emilia Blum
+    visibility: public
+    consent: "2026-11-21"
+    cover: cfbf4375-815f-4df1-a5e3-9b363845f2ce
+    bio:
+      en: Emilia is also a good friend who kindly agreed to let me publish photos of her. That is why most of the photos were taken in the moment.
+      de: Auch Emilia ist eine gute Freundin, die sich freundlicherweise dazu bereit erklärt hat, Bilder von sich veröffentlichen zu lassen. Die meisten Bilder entstanden deswegen aus dem Moment heraus.
+      sv: Även Emilia är en god vän som vänligt nog har gått med på att låta mig publicera bilder av henne. De flesta bilderna är därför tagna spontant och i stunden.

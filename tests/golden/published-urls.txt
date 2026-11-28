@@ -174,6 +174,7 @@
 /de/gallery/gear/
 /de/gallery/general/
 /de/gallery/models/
+/de/gallery/models/emilia-blum/
 /de/gallery/models/julia-hemberger/
 /de/gallery/models/lukas-nagel/
 /de/gallery/models/markus-penninger/
@@ -513,6 +514,7 @@
 /de/gallery/photo/ein-blatt-ein-seerosenblatt-im-klaren-flachwasser/
 /de/gallery/photo/ein-ganzer-baum-in-bluete-apfelbluete-vor-blau/
 /de/gallery/photo/ein-horn-nach-oben-braune-kuh-mit-heraushaengender-zunge/
+/de/gallery/photo/ein-laecheln-fuer-eine-freundin-taetowierte-frau-mit-cat-eye-brille/
 /de/gallery/photo/ein-loch-in-den-wolken-gold-ueber-dem-dunklen-tal/
 /de/gallery/photo/ein-loch-neben-der-stadt-ein-steinbruch-aus-der-luft/
 /de/gallery/photo/ein-pfad-aus-licht-herbstsonne-ueber-dem-see/
@@ -637,6 +639,7 @@
 /de/gallery/photo/gruener-kopf-stockenten-erpel-auf-offenem-wasser/
 /de/gallery/photo/gruener-sattel-eine-huette-zwischen-den-dunklen-ruecken/
 /de/gallery/photo/gruenes-dach-weisse-bretter-ein-altes-haus-stehen-geblieben/
+/de/gallery/photo/haende-in-der-erde-frau-mit-brille-pflegt-eine-efeutute/
 /de/gallery/photo/hafenbrut-graugansfamilie-grast-am-bootssteg/
 /de/gallery/photo/halb-geoeffnet-eine-rosa-rose-faengt-die-letzte-sonne/
 /de/gallery/photo/halt-auf-dem-klee-ackerhummel-auf-einem-weisskleekopf/
@@ -959,6 +962,7 @@
 /de/gallery/photo/wo-das-fjaell-auf-den-see-trifft-akkajaure-in-schwedisch-lappland/
 /de/gallery/photo/wo-der-weg-abbiegt-goldene-stunde-im-fichtenwald/
 /de/gallery/photo/wo-die-berge-enden-das-flachland-hinter-dem-hang/
+/de/gallery/photo/wo-die-felder-falten-werfen-feldscheunen-im-morgengrauen-auf-der-schwaebischen-alb/
 /de/gallery/photo/wo-die-strasse-nachgab-erdrutsch-ueber-dem-stausee/
 /de/gallery/photo/wo-die-wiese-auf-den-fels-trifft-kuestensommer-in-schweden/
 /de/gallery/photo/wo-die-wolke-endet-gratlinie-am-rand-des-nebels/
@@ -1381,6 +1385,7 @@
 /en/gallery/gear/
 /en/gallery/general/
 /en/gallery/models/
+/en/gallery/models/emilia-blum/
 /en/gallery/models/julia-hemberger/
 /en/gallery/models/lukas-nagel/
 /en/gallery/models/markus-penninger/
@@ -1786,6 +1791,7 @@
 /en/gallery/photo/grounded-bumblebee-resting-in-the-grass/
 /en/gallery/photo/half-a-thought-woman-on-a-windowsill-against-city-lights/
 /en/gallery/photo/half-open-a-pink-rose-catching-the-last-sun/
+/en/gallery/photo/hands-in-the-soil-woman-in-glasses-tending-a-pothos/
 /en/gallery/photo/hanging-on-grasshopper-gripping-a-blade-of-grass/
 /en/gallery/photo/hanging-under-carder-bee-below-the-clover/
 /en/gallery/photo/hanging-underneath-a-bee-below-the-scabious/
@@ -1997,6 +2003,7 @@
 /en/gallery/photo/slow-curve-slow-worm-winding-across-the-track/
 /en/gallery/photo/small-and-perfect-a-daisy-in-the-lawn/
 /en/gallery/photo/small-white-stars-fleabane-in-the-summer-grass/
+/en/gallery/photo/smiling-for-a-friend-tattooed-woman-in-cat-eye-glasses/
 /en/gallery/photo/smiling-lamb-spring-lamb-basking-in-the-afternoon-sun/
 /en/gallery/photo/smoke-and-mist-a-valley-town-below-the-alps/
 /en/gallery/photo/smoke-in-the-evening-sun-a-swedish-torch-burning/
@@ -2188,6 +2195,7 @@
 /en/gallery/photo/what-the-mountain-said-a-hiker-with-his-notebook-in-the-swedish-fjall/
 /en/gallery/photo/wheel-and-flag-an-old-mill-house-in-switzerland/
 /en/gallery/photo/where-the-cloud-stops-ridgeline-at-the-edge-of-the-fog/
+/en/gallery/photo/where-the-fields-fold-field-barns-at-dawn-on-the-swabian-alb/
 /en/gallery/photo/where-the-fjall-meets-the-lake-akkajaure-swedish-lapland/
 /en/gallery/photo/where-the-meadow-meets-the-rock-coastal-summer-in-sweden/
 /en/gallery/photo/where-the-mountains-stop-the-flatland-beyond-the-slope/
@@ -2700,6 +2708,7 @@
 /images/gallery/fill-120x120/grounded-bumblebee-resting-in-the-grass.jpg
 /images/gallery/fill-120x120/half-a-thought-woman-on-a-windowsill-against-city-lights.jpg
 /images/gallery/fill-120x120/half-open-a-pink-rose-catching-the-last-sun.jpg
+/images/gallery/fill-120x120/hands-in-the-soil-woman-in-glasses-tending-a-pothos.jpg
 /images/gallery/fill-120x120/hanging-underneath-a-bee-below-the-scabious.jpg
 /images/gallery/fill-120x120/harbour-brood-greylag-family-grazing-by-the-moorings.jpg
 /images/gallery/fill-120x120/hard-bank-three-mallards-turning-below-a-forested-ridge.jpg
@@ -2775,6 +2784,7 @@
 /images/gallery/fill-120x120/shedding-season-wisent-in-a-moulting-coat.jpg
 /images/gallery/fill-120x120/slow-curve-slow-worm-winding-across-the-track.jpg
 /images/gallery/fill-120x120/small-white-stars-fleabane-in-the-summer-grass.jpg
+/images/gallery/fill-120x120/smiling-for-a-friend-tattooed-woman-in-cat-eye-glasses.jpg
 /images/gallery/fill-120x120/smiling-lamb-spring-lamb-basking-in-the-afternoon-sun.jpg
 /images/gallery/fill-120x120/soft-horizon-a-lone-boulder-in-the-calm-sea.jpg
 /images/gallery/fill-120x120/someone-got-there-first-a-bitten-fly-agaric.jpg
@@ -2843,6 +2853,7 @@
 /images/gallery/fill-120x120/water-below-the-ridge-the-moor-and-the-valley-beyond.jpg
 /images/gallery/fill-120x120/what-it-swallowed-fledgling-sparrow-killed-by-plastic.jpg
 /images/gallery/fill-120x120/what-the-mountain-said-a-hiker-with-his-notebook-in-the-swedish-fjall.jpg
+/images/gallery/fill-120x120/where-the-fields-fold-field-barns-at-dawn-on-the-swabian-alb.jpg
 /images/gallery/fill-120x120/where-the-path-turns-golden-hour-in-the-spruce-wood.jpg
 /images/gallery/fill-120x120/white-and-crimson-two-daisies-side-by-side.jpg
 /images/gallery/fill-120x120/white-and-gold-a-single-rose-against-dark-leaves.jpg
@@ -2894,6 +2905,7 @@
 /images/gallery/fill-480x480-center/shared-table-bumblebee-and-beetle-on-the-same-umbel.jpg
 /images/gallery/fill-480x480-center/slow-ascent-a-roman-snail-climbing-a-trunk.jpg
 /images/gallery/fill-480x480-center/slow-curve-slow-worm-winding-across-the-track.jpg
+/images/gallery/fill-480x480-center/smiling-for-a-friend-tattooed-woman-in-cat-eye-glasses.jpg
 /images/gallery/fill-480x480-center/spring-escort-greylag-pair-leading-the-goslings.jpg
 /images/gallery/fill-480x480-center/standing-tall-bavarian-lamb-in-the-green-pasture.jpg
 /images/gallery/fill-480x480-center/still-dripping-mute-swan-on-blue-water.jpg
@@ -2911,7 +2923,6 @@
 /images/gallery/fill-480x480-center/yellow-on-black-a-fire-salamander-in-the-moss.jpg
 /images/gallery/fill-600x400/falu-red-and-lupins-a-farmhouse-in-the-evening-sun.jpg
 /images/gallery/fill-600x400/the-valley-has-vanished-autumn-ridge-above-the-fog.jpg
-/images/gallery/fill-600x400/touchdown-black-redstart-landing-on-a-limestone-boulder.jpg
 /images/gallery/fill-600x400/tree-cover-alpaca-peeking-out-from-behind-a-trunk.jpg
 /images/gallery/fill-900x900-center/banded-shell-grove-snail-crossing-the-granite.jpg
 /images/gallery/fill-900x900-center/beachtime-wood-sandpiper-passing-through-the-bog-shore.jpg
@@ -2950,6 +2961,7 @@
 /images/gallery/fill-900x900-center/shared-table-bumblebee-and-beetle-on-the-same-umbel.jpg
 /images/gallery/fill-900x900-center/slow-ascent-a-roman-snail-climbing-a-trunk.jpg
 /images/gallery/fill-900x900-center/slow-curve-slow-worm-winding-across-the-track.jpg
+/images/gallery/fill-900x900-center/smiling-for-a-friend-tattooed-woman-in-cat-eye-glasses.jpg
 /images/gallery/fill-900x900-center/spring-escort-greylag-pair-leading-the-goslings.jpg
 /images/gallery/fill-900x900-center/standing-tall-bavarian-lamb-in-the-green-pasture.jpg
 /images/gallery/fill-900x900-center/still-dripping-mute-swan-on-blue-water.jpg
@@ -3220,6 +3232,7 @@
 /images/gallery/fit-1200x1200/grounded-bumblebee-resting-in-the-grass.jpg
 /images/gallery/fit-1200x1200/half-a-thought-woman-on-a-windowsill-against-city-lights.jpg
 /images/gallery/fit-1200x1200/half-open-a-pink-rose-catching-the-last-sun.jpg
+/images/gallery/fit-1200x1200/hands-in-the-soil-woman-in-glasses-tending-a-pothos.jpg
 /images/gallery/fit-1200x1200/hanging-on-grasshopper-gripping-a-blade-of-grass.jpg
 /images/gallery/fit-1200x1200/hanging-under-carder-bee-below-the-clover.jpg
 /images/gallery/fit-1200x1200/hanging-underneath-a-bee-below-the-scabious.jpg
@@ -3429,6 +3442,7 @@
 /images/gallery/fit-1200x1200/slow-curve-slow-worm-winding-across-the-track.jpg
 /images/gallery/fit-1200x1200/small-and-perfect-a-daisy-in-the-lawn.jpg
 /images/gallery/fit-1200x1200/small-white-stars-fleabane-in-the-summer-grass.jpg
+/images/gallery/fit-1200x1200/smiling-for-a-friend-tattooed-woman-in-cat-eye-glasses.jpg
 /images/gallery/fit-1200x1200/smiling-lamb-spring-lamb-basking-in-the-afternoon-sun.jpg
 /images/gallery/fit-1200x1200/smoke-and-mist-a-valley-town-below-the-alps.jpg
 /images/gallery/fit-1200x1200/smoke-in-the-evening-sun-a-swedish-torch-burning.jpg
@@ -3620,6 +3634,7 @@
 /images/gallery/fit-1200x1200/what-the-mountain-said-a-hiker-with-his-notebook-in-the-swedish-fjall.jpg
 /images/gallery/fit-1200x1200/wheel-and-flag-an-old-mill-house-in-switzerland.jpg
 /images/gallery/fit-1200x1200/where-the-cloud-stops-ridgeline-at-the-edge-of-the-fog.jpg
+/images/gallery/fit-1200x1200/where-the-fields-fold-field-barns-at-dawn-on-the-swabian-alb.jpg
 /images/gallery/fit-1200x1200/where-the-fjall-meets-the-lake-akkajaure-swedish-lapland.jpg
 /images/gallery/fit-1200x1200/where-the-meadow-meets-the-rock-coastal-summer-in-sweden.jpg
 /images/gallery/fit-1200x1200/where-the-mountains-stop-the-flatland-beyond-the-slope.jpg
@@ -3888,6 +3903,7 @@
 /images/gallery/fit-1200x630/grounded-bumblebee-resting-in-the-grass.jpg
 /images/gallery/fit-1200x630/half-a-thought-woman-on-a-windowsill-against-city-lights.jpg
 /images/gallery/fit-1200x630/half-open-a-pink-rose-catching-the-last-sun.jpg
+/images/gallery/fit-1200x630/hands-in-the-soil-woman-in-glasses-tending-a-pothos.jpg
 /images/gallery/fit-1200x630/hanging-on-grasshopper-gripping-a-blade-of-grass.jpg
 /images/gallery/fit-1200x630/hanging-under-carder-bee-below-the-clover.jpg
 /images/gallery/fit-1200x630/hanging-underneath-a-bee-below-the-scabious.jpg
@@ -4097,6 +4113,7 @@
 /images/gallery/fit-1200x630/slow-curve-slow-worm-winding-across-the-track.jpg
 /images/gallery/fit-1200x630/small-and-perfect-a-daisy-in-the-lawn.jpg
 /images/gallery/fit-1200x630/small-white-stars-fleabane-in-the-summer-grass.jpg
+/images/gallery/fit-1200x630/smiling-for-a-friend-tattooed-woman-in-cat-eye-glasses.jpg
 /images/gallery/fit-1200x630/smiling-lamb-spring-lamb-basking-in-the-afternoon-sun.jpg
 /images/gallery/fit-1200x630/smoke-and-mist-a-valley-town-below-the-alps.jpg
 /images/gallery/fit-1200x630/smoke-in-the-evening-sun-a-swedish-torch-burning.jpg
@@ -4288,6 +4305,7 @@
 /images/gallery/fit-1200x630/what-the-mountain-said-a-hiker-with-his-notebook-in-the-swedish-fjall.jpg
 /images/gallery/fit-1200x630/wheel-and-flag-an-old-mill-house-in-switzerland.jpg
 /images/gallery/fit-1200x630/where-the-cloud-stops-ridgeline-at-the-edge-of-the-fog.jpg
+/images/gallery/fit-1200x630/where-the-fields-fold-field-barns-at-dawn-on-the-swabian-alb.jpg
 /images/gallery/fit-1200x630/where-the-fjall-meets-the-lake-akkajaure-swedish-lapland.jpg
 /images/gallery/fit-1200x630/where-the-meadow-meets-the-rock-coastal-summer-in-sweden.jpg
 /images/gallery/fit-1200x630/where-the-mountains-stop-the-flatland-beyond-the-slope.jpg
@@ -4532,6 +4550,7 @@
 /images/gallery/fit-1600x1600/grounded-bumblebee-resting-in-the-grass.jpg
 /images/gallery/fit-1600x1600/half-a-thought-woman-on-a-windowsill-against-city-lights.jpg
 /images/gallery/fit-1600x1600/half-open-a-pink-rose-catching-the-last-sun.jpg
+/images/gallery/fit-1600x1600/hands-in-the-soil-woman-in-glasses-tending-a-pothos.jpg
 /images/gallery/fit-1600x1600/hanging-on-grasshopper-gripping-a-blade-of-grass.jpg
 /images/gallery/fit-1600x1600/hanging-under-carder-bee-below-the-clover.jpg
 /images/gallery/fit-1600x1600/hanging-underneath-a-bee-below-the-scabious.jpg
@@ -4718,6 +4737,7 @@
 /images/gallery/fit-1600x1600/slow-curve-slow-worm-winding-across-the-track.jpg
 /images/gallery/fit-1600x1600/small-and-perfect-a-daisy-in-the-lawn.jpg
 /images/gallery/fit-1600x1600/small-white-stars-fleabane-in-the-summer-grass.jpg
+/images/gallery/fit-1600x1600/smiling-for-a-friend-tattooed-woman-in-cat-eye-glasses.jpg
 /images/gallery/fit-1600x1600/smiling-lamb-spring-lamb-basking-in-the-afternoon-sun.jpg
 /images/gallery/fit-1600x1600/smoke-in-the-evening-sun-a-swedish-torch-burning.jpg
 /images/gallery/fit-1600x1600/smooth-rock-open-bay-summer-on-the-swedish-skerries.jpg
@@ -4887,6 +4907,7 @@
 /images/gallery/fit-1600x1600/what-the-mountain-said-a-hiker-with-his-notebook-in-the-swedish-fjall.jpg
 /images/gallery/fit-1600x1600/wheel-and-flag-an-old-mill-house-in-switzerland.jpg
 /images/gallery/fit-1600x1600/where-the-cloud-stops-ridgeline-at-the-edge-of-the-fog.jpg
+/images/gallery/fit-1600x1600/where-the-fields-fold-field-barns-at-dawn-on-the-swabian-alb.jpg
 /images/gallery/fit-1600x1600/where-the-fjall-meets-the-lake-akkajaure-swedish-lapland.jpg
 /images/gallery/fit-1600x1600/where-the-meadow-meets-the-rock-coastal-summer-in-sweden.jpg
 /images/gallery/fit-1600x1600/where-the-path-turns-golden-hour-in-the-spruce-wood.jpg
@@ -5152,6 +5173,7 @@
 /images/gallery/fit-4000x4000/grounded-bumblebee-resting-in-the-grass.jpg
 /images/gallery/fit-4000x4000/half-a-thought-woman-on-a-windowsill-against-city-lights.jpg
 /images/gallery/fit-4000x4000/half-open-a-pink-rose-catching-the-last-sun.jpg
+/images/gallery/fit-4000x4000/hands-in-the-soil-woman-in-glasses-tending-a-pothos.jpg
 /images/gallery/fit-4000x4000/hanging-on-grasshopper-gripping-a-blade-of-grass.jpg
 /images/gallery/fit-4000x4000/hanging-under-carder-bee-below-the-clover.jpg
 /images/gallery/fit-4000x4000/hanging-underneath-a-bee-below-the-scabious.jpg
@@ -5361,6 +5383,7 @@
 /images/gallery/fit-4000x4000/slow-curve-slow-worm-winding-across-the-track.jpg
 /images/gallery/fit-4000x4000/small-and-perfect-a-daisy-in-the-lawn.jpg
 /images/gallery/fit-4000x4000/small-white-stars-fleabane-in-the-summer-grass.jpg
+/images/gallery/fit-4000x4000/smiling-for-a-friend-tattooed-woman-in-cat-eye-glasses.jpg
 /images/gallery/fit-4000x4000/smiling-lamb-spring-lamb-basking-in-the-afternoon-sun.jpg
 /images/gallery/fit-4000x4000/smoke-and-mist-a-valley-town-below-the-alps.jpg
 /images/gallery/fit-4000x4000/smoke-in-the-evening-sun-a-swedish-torch-burning.jpg
@@ -5552,6 +5575,7 @@
 /images/gallery/fit-4000x4000/what-the-mountain-said-a-hiker-with-his-notebook-in-the-swedish-fjall.jpg
 /images/gallery/fit-4000x4000/wheel-and-flag-an-old-mill-house-in-switzerland.jpg
 /images/gallery/fit-4000x4000/where-the-cloud-stops-ridgeline-at-the-edge-of-the-fog.jpg
+/images/gallery/fit-4000x4000/where-the-fields-fold-field-barns-at-dawn-on-the-swabian-alb.jpg
 /images/gallery/fit-4000x4000/where-the-fjall-meets-the-lake-akkajaure-swedish-lapland.jpg
 /images/gallery/fit-4000x4000/where-the-meadow-meets-the-rock-coastal-summer-in-sweden.jpg
 /images/gallery/fit-4000x4000/where-the-mountains-stop-the-flatland-beyond-the-slope.jpg
@@ -5824,6 +5848,7 @@
 /images/gallery/fit-600x600/grounded-bumblebee-resting-in-the-grass.jpg
 /images/gallery/fit-600x600/half-a-thought-woman-on-a-windowsill-against-city-lights.jpg
 /images/gallery/fit-600x600/half-open-a-pink-rose-catching-the-last-sun.jpg
+/images/gallery/fit-600x600/hands-in-the-soil-woman-in-glasses-tending-a-pothos.jpg
 /images/gallery/fit-600x600/hanging-on-grasshopper-gripping-a-blade-of-grass.jpg
 /images/gallery/fit-600x600/hanging-under-carder-bee-below-the-clover.jpg
 /images/gallery/fit-600x600/hanging-underneath-a-bee-below-the-scabious.jpg
@@ -6033,6 +6058,7 @@
 /images/gallery/fit-600x600/slow-curve-slow-worm-winding-across-the-track.jpg
 /images/gallery/fit-600x600/small-and-perfect-a-daisy-in-the-lawn.jpg
 /images/gallery/fit-600x600/small-white-stars-fleabane-in-the-summer-grass.jpg
+/images/gallery/fit-600x600/smiling-for-a-friend-tattooed-woman-in-cat-eye-glasses.jpg
 /images/gallery/fit-600x600/smiling-lamb-spring-lamb-basking-in-the-afternoon-sun.jpg
 /images/gallery/fit-600x600/smoke-and-mist-a-valley-town-below-the-alps.jpg
 /images/gallery/fit-600x600/smoke-in-the-evening-sun-a-swedish-torch-burning.jpg
@@ -6224,6 +6250,7 @@
 /images/gallery/fit-600x600/what-the-mountain-said-a-hiker-with-his-notebook-in-the-swedish-fjall.jpg
 /images/gallery/fit-600x600/wheel-and-flag-an-old-mill-house-in-switzerland.jpg
 /images/gallery/fit-600x600/where-the-cloud-stops-ridgeline-at-the-edge-of-the-fog.jpg
+/images/gallery/fit-600x600/where-the-fields-fold-field-barns-at-dawn-on-the-swabian-alb.jpg
 /images/gallery/fit-600x600/where-the-fjall-meets-the-lake-akkajaure-swedish-lapland.jpg
 /images/gallery/fit-600x600/where-the-meadow-meets-the-rock-coastal-summer-in-sweden.jpg
 /images/gallery/fit-600x600/where-the-mountains-stop-the-flatland-beyond-the-slope.jpg
@@ -6316,6 +6343,7 @@
 /images/gallery/grounded-bumblebee-resting-in-the-grass.jpg
 /images/gallery/half-a-thought-woman-on-a-windowsill-against-city-lights.jpg
 /images/gallery/half-open-a-pink-rose-catching-the-last-sun.jpg
+/images/gallery/hands-in-the-soil-woman-in-glasses-tending-a-pothos.jpg
 /images/gallery/hanging-on-grasshopper-gripping-a-blade-of-grass.jpg
 /images/gallery/hanging-under-carder-bee-below-the-clover.jpg
 /images/gallery/hanging-underneath-a-bee-below-the-scabious.jpg
@@ -6525,6 +6553,7 @@
 /images/gallery/slow-curve-slow-worm-winding-across-the-track.jpg
 /images/gallery/small-and-perfect-a-daisy-in-the-lawn.jpg
 /images/gallery/small-white-stars-fleabane-in-the-summer-grass.jpg
+/images/gallery/smiling-for-a-friend-tattooed-woman-in-cat-eye-glasses.jpg
 /images/gallery/smiling-lamb-spring-lamb-basking-in-the-afternoon-sun.jpg
 /images/gallery/smoke-and-mist-a-valley-town-below-the-alps.jpg
 /images/gallery/smoke-in-the-evening-sun-a-swedish-torch-burning.jpg
@@ -6716,6 +6745,7 @@
 /images/gallery/what-the-mountain-said-a-hiker-with-his-notebook-in-the-swedish-fjall.jpg
 /images/gallery/wheel-and-flag-an-old-mill-house-in-switzerland.jpg
 /images/gallery/where-the-cloud-stops-ridgeline-at-the-edge-of-the-fog.jpg
+/images/gallery/where-the-fields-fold-field-barns-at-dawn-on-the-swabian-alb.jpg
 /images/gallery/where-the-fjall-meets-the-lake-akkajaure-swedish-lapland.jpg
 /images/gallery/where-the-meadow-meets-the-rock-coastal-summer-in-sweden.jpg
 /images/gallery/where-the-mountains-stop-the-flatland-beyond-the-slope.jpg
@@ -6910,6 +6940,7 @@
 /sv/gallery/gear/
 /sv/gallery/general/
 /sv/gallery/models/
+/sv/gallery/models/emilia-blum/
 /sv/gallery/models/julia-hemberger/
 /sv/gallery/models/lukas-nagel/
 /sv/gallery/models/markus-penninger/
@@ -6992,6 +7023,7 @@
 /sv/gallery/photo/damm-pa-alvaret-en-bil-korsar-olands-kalkslatt/
 /sv/gallery/photo/dar-angen-moter-klippan-kustsommar-i-sverige/
 /sv/gallery/photo/dar-bergen-tar-slut-slattlandet-bortom-sluttningen/
+/sv/gallery/photo/dar-falten-veckar-sig-lador-i-gryningen-pa-schwabische-alb/
 /sv/gallery/photo/dar-fjallet-moter-sjon-akkajaure-i-lappland/
 /sv/gallery/photo/dar-molnet-slutar-kamlinje-vid-dimmans-kant/
 /sv/gallery/photo/dar-stigen-viker-av-gyllene-timme-i-granskogen/
@@ -7210,6 +7242,7 @@
 /sv/gallery/photo/ett-helt-trad-i-blom-appelblom-mot-blatt/
 /sv/gallery/photo/ett-horn-uppat-brun-ko-med-tungan-ute/
 /sv/gallery/photo/ett-kapell-pa-gransen-till-natten-wendelsteinkircherl-i-skymningen-bayern/
+/sv/gallery/photo/ett-leende-till-en-van-tatuerad-kvinna-med-cateye-glasogon/
 /sv/gallery/photo/ett-oga-for-de-sma-tingen-man-fotograferar-en-kanga-som-blivit-blomkruka-pa-en-trottoar-i-lulea/
 /sv/gallery/photo/ett-segel-och-en-skyline-kopenhamn-tvars-over-oresund/
 /sv/gallery/photo/ett-spar-till-stugan-vintersol-over-dalen/
@@ -7311,6 +7344,7 @@
 /sv/gallery/photo/hallet-mot-himlen-ett-lonnlov-som-gulnar/
 /sv/gallery/photo/halvoppen-en-rosa-ros-fangar-sista-solen/
 /sv/gallery/photo/hamnkull-gragasfamilj-betar-vid-batplatserna/
+/sv/gallery/photo/handerna-i-jorden-kvinna-med-glasogon-skoter-en-gullranka/
 /sv/gallery/photo/hangande-under-akerhumla-under-klovern/
 /sv/gallery/photo/hangande-under-ett-bi-under-vaddblomman/
 /sv/gallery/photo/hangd-pa-stegen-en-cyklamen-i-vit-kruka/
