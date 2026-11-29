@@ -110,11 +110,11 @@ test("\"detailed map\" is the opt-in, and reaches only the companion @mobile", a
   const gl = page.locator(".leaflet-dex-basemap-pane .leaflet-gl-layer");
   await expect(gl).toBeAttached();
   await expect(gl).toHaveAttribute("data-flavor", "light");
-  await page.waitForTimeout(1200);
-
-  expect(tiles.hit.some((u) => u.endsWith("/api/tiles/basemap.json")), "no TileJSON requested").toBe(true);
-  expect(tiles.hit.some((u) => /\/api\/tiles\/basemap\/\d{8}\/\d+\/\d+\/\d+\.mvt$/.test(u)), "no basemap tiles requested").toBe(true);
-  expect(tiles.hit.some((u) => /\/api\/tiles\/gbif\/\d+\/\d+\/\d+\/\d+\.png$/.test(u)), "no GBIF overlay requested").toBe(true);
+  /* Polled, not a fixed wait: under a full parallel run MapLibre in Firefox can
+     take well over a second to ask for its first tile. */
+  await expect.poll(() => tiles.hit.some((u) => u.endsWith("/api/tiles/basemap.json")), { message: "no TileJSON requested" }).toBe(true);
+  await expect.poll(() => tiles.hit.some((u) => /\/api\/tiles\/basemap\/\d{8}\/\d+\/\d+\/\d+\.mvt$/.test(u)), { message: "no basemap tiles requested" }).toBe(true);
+  await expect.poll(() => tiles.hit.some((u) => /\/api\/tiles\/gbif\/\d+\/\d+\/\d+\/\d+\.png$/.test(u)), { message: "no GBIF overlay requested" }).toBe(true);
 
   const unexpected = probe.network.external.filter((u) => !/companion\.lna-dev\.net/.test(u) && !ANALYTICS.test(u));
   expect(unexpected, `detailed mode reached a third party\n${unexpected.join("\n")}`).toEqual([]);

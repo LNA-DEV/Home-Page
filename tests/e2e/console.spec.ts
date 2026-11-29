@@ -34,7 +34,9 @@ for (const [theme, url] of Object.entries(PAGES)) {
 
     const res = await page.goto(url);
     expect(res?.status(), url).toBeLessThan(400);
-    await page.waitForLoadState("networkidle").catch(() => {});
+    /* Best effort, and capped: without its own timeout a page that never goes
+       idle under a full parallel run (Firefox, /gaming/) used up the whole test. */
+    await page.waitForLoadState("networkidle", { timeout: 15_000 }).catch(() => {});
     await page.waitForTimeout(400);
 
     expect(probe.pageErrors, `${url}\n${probe.pageErrors.join("\n")}`).toEqual([]);
