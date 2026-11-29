@@ -1,14 +1,14 @@
 ---
 title: "TFP-Shootings in Rosenheim – Porträts aus dem Moment"
 linkTitle: "Porträts & TFP"
-description: "Ich suche Menschen aus der Region, die Lust auf ein entspanntes Shooting draußen haben. Kein Studio und kein Geld: ein paar Stunden Zeit gegen Bilder für uns beide."
+description: "Ich suche Menschen aus der Region, die Lust auf ein entspanntes Shooting in der Stadt oder Natur haben. Ein paar entspannte Stunden – kein Studio, kein Geld."
 # The title carries the search terms; the site name alone keeps it near 60 characters.
 titleSuffix: "LNA-DEV"
 params:
   theme: gallery-portraits
   featured_image: "cfbf4375-815f-4df1-a5e3-9b363845f2ce"
   hero_position: "50% 25%"
-  kicker: "TFP-Shootings in Rosenheim, im Inntal und am Chiemsee"
+  kicker: "TFP-Shootings in Rosenheim, im Inntal und der Region"
   heading: "Porträts aus dem Moment"
   facts:
     - "TFP · Time for Pictures"
@@ -18,43 +18,41 @@ params:
   # Shown under the grid on /gallery/models/ (layouts/_default/list.html).
   teaser:
     title: "Lust auf ein Shooting?"
-    text: "Ich suche Models aus Rosenheim und Umgebung: TFP, draußen, ganz ohne Studio."
+    text: "Ich suche Menschen aus Rosenheim und Umgebung, die Lust auf ein entspanntes Shooting haben: TFP, draußen, ganz ohne Studio."
   # Shown after the photos on every model page but the owner's (model-detail.html).
   invite: "Du möchtest auch fotografiert werden?"
 ---
 
-Seit einiger Zeit fotografiere ich nicht mehr nur Tiere und Landschaften, sondern auch Menschen. Angefangen hat das mit Freundinnen und Freunden: im Urlaub, beim Wandern, an einem Abend in der Stadt. Jetzt möchte ich mehr daraus machen und suche Leute aus der Gegend, die mitmachen.
+Angefangen habe ich eher mit Landschaftsfotografie und Natur. Später bin ich dann auch ein bisschen in Richtung Tierfotografie gegangen. Mittlerweile hat sich meine Leidenschaft für die Fotografie auch auf Portraits weiterentwickelt. Am Anfang mit Portraits von Freundinnen und Freunden, die aus dem Moment heraus entstanden sind. Inzwischen möchte ich das gerne weiterentwickeln und neue Leute kennenlernen, die Bock darauf haben, entspannt Bilder zu machen.
 
-Das Ganze läuft als **TFP-Shooting**, kurz für *Time for Pictures*: Niemand zahlt etwas. Du bringst deine Zeit mit, ich meine Kamera, und am Ende haben wir beide Bilder, die wir zeigen dürfen.
+Das Ganze läuft als **TFP-Shooting**, kurz für *Time for Pictures*: Niemand bezahlt etwas. Im Prinzip machen wir einfach Fotos, die wir dann beide benutzen können.
 
 {{< chapter title="Wer fotografiert" >}}
 {{< storyAuthor layout="left" caption="Ich, auf dem Bohlenweg im Moor" alt="Lukas Nagel lehnt mit einer Kamera mit langem Teleobjektiv an einer Birke auf einem schmalen Bohlenweg im Moor, umgeben von Nadelbäumen und blühendem Heidekraut." >}}
-Ich bin Lukas, Softwareentwickler und Hobbyfotograf aus der Gegend um Rosenheim. Mit der Kamera bin ich am liebsten draußen: im Moor, am Inn, in den Bergen.
 
-Aus der Tierfotografie habe ich mitgenommen, dass gute Bilder selten auf Kommando entstehen. Ich warte lieber auf den Moment, in dem jemand vergisst, dass eine Kamera da ist, und auf das richtige Licht.
+Ich bin Lukas, Softwareentwickler und Hobbyfotograf aus der Gegend um Rosenheim. Mit meiner Kamera bin ich meist draußen unterwegs, ob in den Filzen, der Stadt oder den Bergen.
 
-Mehr über mich gibt es auf [Über mich](../../lukas-nagel/), und wie ich sonst fotografiere, zum Beispiel in [Die Tierwelt des Inntals](../projects/wildlife-of-inn-valley/).
+Mehr über mich gibt es auf [Über mich](../../lukas-nagel/) und unter [Portfolio]() oder [Fotografie]() kannst du dir meine restliche Fotografie anschauen.
 {{< /storyAuthor >}}
 {{< /chapter >}}
 
 {{< chapter title="Bisherige Shootings" >}}
-Bisher haben sich vor allem Freunde vor meine Kamera getraut. Hier ist eine kleine Auswahl; wer möchte, hat außerdem eine eigene Seite mit allen Bildern.
 
 {{< storyPhotos ids="77f727e4-5834-4fcc-8d8f-f1568de7ade9, 2db337fc-aac0-4b88-89f6-360a79ccd296, 29c78cfa-ed08-4686-9bd0-70f2aa86dfda" layout="trio" title="Markus · Fjäll und Stockholm" note="Aus einem gemeinsamen Urlaub in Schweden" >}}
 
 {{< storyPhoto id="afe15916-0eb0-46aa-a3a7-1ecca8d2e623" layout="right" >}}
-### Julia · Ein Abend am Fenster
+### Julia · Shooting am Fenster
 
-Julia und ich sind schon seit einiger Zeit gut befreundet. Diese Bilder sind an einem Abend am Fenster entstanden, vor den Lichtern der Stadt, einfach aus dem Moment heraus.
+Dieses Foto ist an einem gemütlichen Abend mit Julia, einer guten Freundin, entstanden. Es behält den gemütlichen Vibe bei und zeigt schönes buntes Bokeh in den Rosenheimer Straßen.
 {{< /storyPhoto >}}
 
 {{< storyPhoto id="fb109f2a-9ae6-49ee-9e90-a893a755b6b5" layout="left" >}}
 ### Emilia · Unter Freunden
 
-Auch Emilia ist eine gute Freundin. Die Bilder sind in Rosenheim entstanden, unter Freunden und einfach aus dem Moment heraus.
+Auch hier haben wir ein Foto direkt aus dem Moment: Emilia zeigt einem Freund, wie man sich richtig um eine Pflanze kümmert.
 {{< /storyPhoto >}}
 
-{{< storyModels ids="markus-penninger, julia-hemberger, emilia-blum" notes="Seit der Schulzeit befreundet | Seit ein paar Jahren befreundet | Eine gute Freundin" invite="#kontakt" >}}
+{{< storyModels ids="markus-penninger, julia-hemberger, emilia-blum" notes="Fotos aus Schweden | Gemütliche Bilder vor der Stadt | Dokumentation im Moment" invite="#kontakt" >}}
 {{< /chapter >}}
 
 {{< storyPhoto id="9704dff0-5ee0-4213-974d-72affc60114e" layout="wide" />}}
@@ -63,61 +61,45 @@ Auch Emilia ist eine gute Freundin. Die Bilder sind in Rosenheim entstanden, unt
 {{< storySteps >}}
 1. ### Du schreibst mir
 
-   Ein paar Sätze reichen: wer du bist, und ob du schon eine Idee hast. Erfahrung vor der Kamera brauchst du keine.
+   Ein paar Sätze reichen: wer du bist und ob du schon eine Idee hast. Erfahrung vor der Kamera brauchst du keine. Der Vibe soll ganz entspannt sein.
 
 2. ### Wir planen zusammen
 
-   Ort, Uhrzeit, Kleidung. Am liebsten draußen und bei gutem Licht, also früh am Morgen oder am Abend. Ein paar Orte, die ich mag:
+   Ort, Uhrzeit, Kleidung. Am liebsten draußen und bei gutem Licht, also früh am Morgen oder am Abend. (Aber auch am Nachmittag lässt sich etwas machen.) 
+
+   Ein paar Orte, die infrage kommen:
 
    {{< storyChips "Rosenheim, Am Inn, Moore im Inntal, Simssee, Chiemsee, Die Berge im Süden" >}}
 
-3. ### Wir halten es schriftlich fest
+3. ### Wir halten schriftlich die Rahmenbedingungen fest
 
-   Eine kurze TFP-Vereinbarung: wer welche Bilder wofür nutzen darf, und wie sichtbar du auf dieser Seite sein möchtest. Keine Überraschungen hinterher.
+   Eine kurze TFP-Vereinbarung: Dies bietet für uns beide die Sicherheit zu wissen, wer für was die Bilder nutzen darf.
 
 4. ### Das Shooting
 
-   Ohne Druck und mit Pausen. Wenn du magst, bring jemanden mit.
+   Die Situation soll ganz entspannt sein und ohne Druck. So viele coole Bilder wie wir hinbekommen bekommen wir hin. Wir hetzen nicht jeder Möglichkeit hinterher, sondern gehen es ruhig an. Für den Anfang am besten an einem öffentlichen Ort.
 
-   {{< todo "Wie lange dauert ein Shooting ungefähr, z. B. 1–3 Stunden?" >}}
+5. ### Wir entscheiden, welche Bilder veröffentlicht werden
 
-5. ### Du bekommst deine Bilder
+   Bearbeitete Bilder in voller Auflösung. Veröffentlicht wird nur, was wir beide gut finden und „genehmigt“ haben.
 
-   Bearbeitete Bilder in voller Auflösung. Veröffentlicht wird nur, was wir beide gut finden.
-
-   {{< todo "Wie viele bearbeitete Bilder, und bis wann? Die Zahl gehört auch unter „Du bekommst“ in Kapitel 4." >}}
 {{< /storySteps >}}
 {{< /chapter >}}
 
-{{< chapter title="Deine Bilder, deine Entscheidung" >}}
-Mir ist wichtig, dass du jederzeit weißt, was mit deinen Bildern passiert, und dass du es dir später anders überlegen kannst.
+{{< chapter title="Der Deal" >}}
+Mir ist wichtig, dass du jederzeit weißt, was mit deinen Bildern passiert. Prinzipiell machen wir einfach Fotos, die wir dann für Social Media und Portfolios/Websites nicht kommerziell nutzen können.
 
 {{< storyCards >}}
 ### Du bekommst
 
-- bearbeitete Bilder in voller Auflösung
-- das Recht, sie privat und für dein Portfolio zu nutzen, etwa auf Instagram mit Credit
-- auf Wunsch eine eigene Seite unter [Models](../models/), mit deinen Links
+- Bearbeitete Bilder in voller Auflösung
+- Das Recht, sie privat und für dein Portfolio zu nutzen, etwa auf Instagram mit Credit
 
 ### Ich bekomme
 
 - Bilder für mein Portfolio, hier und auf Social Media
-- nur die, die wir beide freigegeben haben
-- keine kommerzielle Nutzung, weder durch mich noch durch andere
-{{< /storyCards >}}
-
-{{< storyCards title="Wie sichtbar du sein möchtest" note="Es gibt keine Voreinstellung. Du entscheidest, und du kannst es jederzeit ändern." style="outline" icons="eye, link, eye-off" >}}
-### Öffentlich
-
-Dein Name steht an den Bildern. Du hast eine eigene Seite unter Models, die man auch über Suchmaschinen findet.
-
-### Nicht gelistet
-
-Dein Name steht an den Bildern, aber deine Seite taucht in keiner Liste und in keiner Suchmaschine auf.
-
-### Verborgen
-
-Dein Name erscheint nirgends auf der Seite: keine eigene Seite, kein Name an den Bildern.
+- Nur die, die wir beide freigegeben haben
+- Keine kommerzielle Nutzung, weder durch mich noch durch andere
 {{< /storyCards >}}
 {{< /chapter >}}
 
@@ -129,21 +111,20 @@ Nein. Bei TFP zahlt niemand etwas, weder du noch ich.
 
 ### Ich habe noch nie gemodelt. Geht das trotzdem?
 
-Ja, sehr gut sogar. Die Bilder auf dieser Seite sind mit Freunden entstanden, nicht mit Profis.
+Ja, sehr gut sogar. Die Bilder auf dieser Seite sind mit Freunden entstanden, nicht mit Profis. 
 
 ### Darf ich die Bilder auf Instagram posten?
 
-Ja. Ich freue mich über eine Markierung; die Details stehen in der Vereinbarung.
+Selbstverständlich. Die Idee ist, dass wir die Bilder beide nutzen können. Namensnennung ist erwünscht. Mehr dazu in der Vereinbarung.
 
 ### Welche Art von Shootings machst du?
 
-Porträts und Alltagsszenen, draußen und in deiner eigenen Kleidung.
-
-{{< todo "Deine Grenze, z. B.: Keine Akt- oder Dessous-Shootings." >}}
+Porträts und Alltagsszenen, draußen und in deiner eigenen Kleidung. Der Vibe soll entspannt sein und was wir shooten, entscheiden wir gemeinsam davor und spontan in der Situation.
 
 ### Gibt es ein Mindestalter?
 
-{{< todo "Das Mindestalter, z. B.: Ab 18. Jüngere nur mit Einverständnis der Eltern." >}}
+Mindestalter ist 18 Jahre.
+
 {{< /storyFaq >}}
 
 {{< storyContact channels="email, instagram, matrix" id="kontakt" >}}
