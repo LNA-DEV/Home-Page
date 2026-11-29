@@ -32,7 +32,7 @@ Das Ganze läuft als **TFP-Shooting**, kurz für *Time for Pictures*: Niemand be
 
 Ich bin Lukas, Softwareentwickler und Hobbyfotograf aus der Gegend um Rosenheim. Mit meiner Kamera bin ich meist draußen unterwegs, ob in den Filzen, der Stadt oder den Bergen.
 
-Mehr über mich gibt es auf [Über mich](../../lukas-nagel/) und unter [Portfolio]() oder [Fotografie]() kannst du dir meine restliche Fotografie anschauen.
+Mehr über mich gibt es auf [Über mich](../../lukas-nagel/) und unter [Portfolio](../portfolio/) oder [Fotografie](../) kannst du dir meine restliche Fotografie anschauen.
 {{< /storyAuthor >}}
 {{< /chapter >}}
 
