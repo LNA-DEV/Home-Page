@@ -887,3 +887,17 @@
   originalLanguage: de
   languagesRead:
     - de
+
+- title: "Sturmdahlie"
+  series: Die Bücher der Macht
+  author: "Liza Grimm"
+  genres: ["fantasy"]
+  year: 2026
+  link: "https://www.goodreads.com/book/show/250765840-sturmdahlie-wind-bringt-ver-nderung"
+  cover: "images/books/covers/Sturmdahlie.jpg"
+  pages: 416
+  rating: 4
+  dateRead: "2026-12-01"
+  originalLanguage: de
+  languagesRead:
+    - de
