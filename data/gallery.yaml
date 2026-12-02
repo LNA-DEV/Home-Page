@@ -19175,6 +19175,7 @@ images:
   src: _DSC5663_26740.jpg
   category: landscape
   section: general
+  portfolio: true
   title:
     en: "Where the Fjäll Meets the Lake - Akkajaure, Swedish Lapland"
     de: "Wo das Fjäll auf den See trifft - Akkajaure in Schwedisch-Lappland"
@@ -19481,6 +19482,7 @@ images:
   src: _DSC4950_11399.jpg
   category: landscape
   section: general
+  portfolio: true
   title:
     en: "Where the Fields Fold - Field Barns at Dawn on the Swabian Alb"
     de: "Wo die Felder Falten werfen - Feldscheunen im Morgengrauen auf der Schwäbischen Alb"
